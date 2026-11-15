@@ -649,7 +649,7 @@ main { counter-reset: sec; }
 .plain-steps li { counter-increment: ps; position: relative; padding: .85rem 0 .85rem 2.6rem; border-bottom: 1px solid var(--line); }
 .plain-steps li::before { content: counter(ps); position: absolute; left: 0; top: .8rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--fjord); color: #fff; font-weight: 700; font-size: .9rem; display: grid; place-items: center; }
 
-/* SMV:Digital-kampagne, runden 9. til 16. november 2026 (skjules af main.js efter runden) */
+/* SMV:Digital-kampagne, runden 9. til 17. november 2026 (skjules af main.js efter runden) */
 .cbar { background: var(--night); color: var(--on-dark); font-size: .95rem; }
 .cbar[hidden] { display: none; }
 .cbar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.25rem; min-height: 3rem; padding-top: .45rem; padding-bottom: .45rem; }

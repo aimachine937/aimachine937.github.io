@@ -263,7 +263,7 @@
   }
 
   // Ansøgningsrunde: ret kun datoen her. Efter datoen skiftes teksten automatisk.
-  var ROUND_END = "2026-11-16T23:55:00+01:00";
+  var ROUND_END = "2026-11-17T23:55:00+01:00";
   if (new Date() > new Date(ROUND_END)) {
     document.querySelectorAll("[data-round-closed]").forEach(function (el) {
       el.textContent = el.getAttribute("data-round-closed");
@@ -355,7 +355,7 @@
     window.addEventListener("scroll", updToc, { passive: true }); window.addEventListener("resize", updToc); updToc();
   }
 
-  // SMV:Digital-kampagne: bånd, delt regning, tidslinje og tjek (runden 9. til 16. november 2026)
+  // SMV:Digital-kampagne: bånd, delt regning, tidslinje og tjek (runden 9. til 17. november 2026)
   (function () {
     var en = document.documentElement.lang === "en";
     var OPENS = new Date("2026-10-26T00:00:00+01:00"), START = new Date("2026-11-09T09:00:00+01:00"), END = new Date(ROUND_END);
@@ -371,12 +371,12 @@
       if (now > END) bar.hidden = true;
       else if (bt) {
         var tag = "<strong>SMV:Digital:</strong> ";
-        if (now < OPENS) bt.innerHTML = tag + (en ? "The draft opens " + om(OPENS) + ", and applications run 9 to 16 November. The grant is up to 150,000 DKK."
-                                             : "Kladden åbner " + om(OPENS) + ", og der søges 9. til 16. november. Tilskuddet er op til 150.000 kr.");
+        if (now < OPENS) bt.innerHTML = tag + (en ? "The draft opens " + om(OPENS) + ", and applications run 9 to 17 November. The grant is up to 150,000 DKK."
+                                             : "Kladden åbner " + om(OPENS) + ", og der søges 9. til 17. november. Tilskuddet er op til 150.000 kr.");
         else if (now < START) bt.innerHTML = tag + (en ? "The draft is open. The application window opens " + om(START) + ", 9 November at 9:00. The grant is up to 150,000 DKK."
                                                        : "Kladden er åben. Ansøgningsvinduet åbner " + om(START) + ", 9. november kl. 9. Tilskuddet er op til 150.000 kr.");
-        else bt.innerHTML = tag + (en ? "The application window is open and closes " + om(END) + ", 16 November at 23:55."
-                                      : "Ansøgningsvinduet er åbent og lukker " + om(END) + ", 16. november kl. 23.55.");
+        else bt.innerHTML = tag + (en ? "The application window is open and closes " + om(END) + ", 17 November at 23:55."
+                                      : "Ansøgningsvinduet er åbent og lukker " + om(END) + ", 17. november kl. 23.55.");
       }
     }
 
@@ -407,9 +407,9 @@
       if (tl.getAttribute("data-shown")) tl.style.setProperty("--fill", tl.getAttribute("data-pos"));
       var lead = document.getElementById("tl-lead");
       if (lead && now <= END) lead.textContent = sameDay(now, END)
-        ? (en ? "The deadline is today, 16 November at 23:55." : "Fristen er i dag, 16. november kl. 23.55.")
-        : (en ? "There are " + dd(days(now, END)) + " until the deadline on 16 November. A good project description takes time, so start with the assessment now."
-              : "Der er " + dd(days(now, END)) + " til ansøgningsfristen 16. november. En god projektbeskrivelse tager tid, så start med afklaringen nu.");
+        ? (en ? "The deadline is today, 17 November at 23:55." : "Fristen er i dag, 17. november kl. 23.55.")
+        : (en ? "There are " + dd(days(now, END)) + " until the deadline on 17 November. A good project description takes time, so start with the assessment now."
+              : "Der er " + dd(days(now, END)) + " til ansøgningsfristen 17. november. En god projektbeskrivelse tager tid, så start med afklaringen nu.");
     };
     placeTl(); window.addEventListener("resize", placeTl);
 

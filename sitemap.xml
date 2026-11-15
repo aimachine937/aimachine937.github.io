@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.implement-ai.dk/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/"/>
@@ -10,14 +10,14 @@
   </url>
   <url>
     <loc>https://www.implement-ai.dk/ai-agenter/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/ai-agenter/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/ai-agenter/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/ai-politik/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/ai-politik/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/ai-policy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/ai-politik/"/>
@@ -25,28 +25,28 @@
   </url>
   <url>
     <loc>https://www.implement-ai.dk/automatisering/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/automatisering/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/automation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/automatisering/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/beslutningsmoede/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/beslutningsmoede/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/decision-meeting/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/beslutningsmoede/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/copilot/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/copilot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/copilot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/copilot/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/"/>
@@ -54,14 +54,14 @@
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/ai-agents/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/ai-agenter/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/ai-agenter/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/ai-policy/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/ai-politik/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/ai-policy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/ai-politik/"/>
@@ -69,60 +69,60 @@
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/automation/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/automatisering/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/automation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/automatisering/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/copilot/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/copilot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/copilot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/copilot/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/decision-meeting/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/beslutningsmoede/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/decision-meeting/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/beslutningsmoede/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/example-offer/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/tilbud-eksempel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/example-offer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/tilbud-eksempel/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/insights/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/insights/ai-policy-template/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/viden/ai-politik-skabelon/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/insights/ai-policy-template/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/viden/ai-politik-skabelon/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/insights/copilot-licence-price-businesses/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/viden/copilot-licens-pris-virksomheder/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/insights/copilot-licence-price-businesses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/viden/copilot-licens-pris-virksomheder/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/smv-digital/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/smv-digital/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/smv-digital/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/smv-digital/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/en/working-together/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/samarbejde/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/working-together/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/samarbejde/"/>
@@ -130,22 +130,22 @@
   </url>
   <url>
     <loc>https://www.implement-ai.dk/haandvaerk-og-service/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <image:image><image:loc>https://www.implement-ai.dk/assets/haandvaerk-hero.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/produktion-og-engros/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <image:image><image:loc>https://www.implement-ai.dk/assets/produktion-hero.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/revisorer-og-bogholdere/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <image:image><image:loc>https://www.implement-ai.dk/assets/revisorer-hero.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/samarbejde/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/samarbejde/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/working-together/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/samarbejde/"/>
@@ -153,62 +153,62 @@
   </url>
   <url>
     <loc>https://www.implement-ai.dk/smv-digital/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/smv-digital/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/smv-digital/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/smv-digital/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/tilbud-eksempel/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/tilbud-eksempel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/example-offer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/tilbud-eksempel/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/viden/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/viden/ai-forordningen-artikel-4-ai-faerdigheder/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/viden/ai-politik-skabelon/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/viden/ai-politik-skabelon/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/insights/ai-policy-template/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/viden/ai-politik-skabelon/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/viden/chatgpt-til-virksomheder-pris-gdpr/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/viden/copilot-chatgpt-claude-gemini/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/viden/copilot-licens-pris-virksomheder/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.implement-ai.dk/viden/copilot-licens-pris-virksomheder/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.implement-ai.dk/en/insights/copilot-licence-price-businesses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.implement-ai.dk/viden/copilot-licens-pris-virksomheder/"/>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/viden/foer-i-taender-for-copilot/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/viden/hvor-gaar-danske-smv-i-staa-med-ai/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/viden/maerkning-af-ai-indhold-2-december/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://www.implement-ai.dk/viden/smv-digital-hvad-daekker-tilskuddet/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
 </urlset>

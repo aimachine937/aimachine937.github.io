@@ -272,6 +272,7 @@ p { margin: 0 0 1em; max-width: 64ch; }
 .price-box p { margin: 0; color: var(--muted); font-size: .95rem; }
 .price-box a { font-weight: 700; }
 @media (min-width: 700px) { .price-box { grid-template-columns: 1fr auto; align-items: center; } .price-box a { grid-column: 1 / -1; } }
+.price-box.next-box { grid-template-columns: 1fr; } /* Næste skridt-boksen i artikler har ingen pris, så én kolonne */
 .contact .cta-signal { background: var(--paper); color: var(--ink); }
 .contact .cta-signal:hover { background: #fff; }
 .more { display: inline-block; margin-top: .75rem; font-weight: 700; }
@@ -889,3 +890,46 @@ main { counter-reset: sec; }
 .video-tabs button { font: inherit; font-size: .95rem; font-weight: 500; color: var(--muted); background: transparent; border: 0; border-bottom: 2px solid transparent; border-radius: 0; padding: .6rem 0; margin-bottom: -1px; cursor: pointer; min-height: 44px; white-space: nowrap; }
 .video-tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); font-weight: 700; }
 .video-tabs button:hover { color: var(--ink); }
+
+/* Artikler fra kildekode/artikler (runde 82): eksempelboks, redaktionsnoter i kladder og "Næste skridt"-boks */
+.article .eksempel { margin: 1.5rem 0; padding: 1.1rem 1.25rem; border-left: 3px solid var(--fjord); background: var(--card); }
+.article .eksempel-label { font-size: .85rem; color: var(--muted); margin: 0 0 .5rem; }
+.article .eksempel p:last-child { margin-bottom: 0; }
+.article .kilder { font-size: .92rem; color: var(--muted); }
+.article .kilder li { margin-bottom: .4rem; }
+.tjek { background: var(--signal); color: var(--ink); padding: 0 .3em; border-radius: 2px; }
+.next-box a { font-weight: 700; }
+
+/* Pakker og priser (/pakker/, kildekode/pakker.py): pakkeafsnit, sammenligningstabel og venteliste */
+.pakke-head { display: grid; gap: 1.25rem; margin-bottom: 1.5rem; }
+.pakke-head h2 { margin-bottom: .5rem; }
+.pakke-head .lead { margin: 0; }
+.pakke-pris .price { margin: 0; font-size: 2.25rem; }
+.pakke-pris .priv, .pakke-drift { margin: .35rem 0 0; font-size: .9rem; color: var(--muted); }
+@media (min-width: 800px) { .pakke-head { grid-template-columns: 1fr auto; align-items: start; column-gap: 3rem; } .pakke-pris { text-align: right; } .pakke-pris .price { text-align: right; } }
+.pakke-meta { color: var(--muted); font-size: .98rem; margin: 0 0 1.5rem; }
+.pakke-meta strong { color: var(--ink); }
+.pakke-meta strong + strong, .pakke-meta strong:not(:first-child) { margin-left: .75rem; }
+.pakke h3 { margin-top: 2rem; }
+.pakke-levs { border-top: 1px solid var(--ink); }
+.pakke-lev { display: grid; gap: .25rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.pakke-lev h4 { margin: 0; font-size: 1.05rem; }
+.pakke-lev p { margin: 0; color: var(--muted); }
+@media (min-width: 800px) { .pakke-lev { grid-template-columns: 14rem 1fr; column-gap: 2rem; } }
+.pakke-note { margin-top: 1.5rem; padding-left: 1rem; border-left: 3px solid var(--fjord); }
+.cmp { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: .98rem; }
+.cmp caption { text-align: left; color: var(--muted); font-size: .9rem; padding-bottom: .5rem; }
+.cmp th, .cmp td { text-align: left; vertical-align: top; padding: .8rem .75rem .8rem 0; border-bottom: 1px solid var(--line); }
+.cmp thead th { border-bottom: 1px solid var(--ink); font-weight: 700; }
+.cmp thead th a { color: var(--ink); text-decoration: none; }
+.cmp thead th a:hover { color: var(--fjord); text-decoration: underline; }
+.cmp tbody th { font-weight: 500; color: var(--muted); width: 9rem; }
+.cmp small { display: block; color: var(--muted); font-size: .88rem; margin-top: .2rem; }
+@media (max-width: 700px) { .cmp thead { position: absolute; left: -9999px; } .cmp tr { display: block; padding: .75rem 0; border-bottom: 1px solid var(--line); } .cmp tbody th { display: block; width: auto; border: 0; padding: 0 0 .25rem; } .cmp td { display: block; border: 0; padding: .15rem 0; } .cmp td::before { content: attr(data-pakke) ": "; font-weight: 700; } }
+.venteliste { margin: 1.5rem 0 0; padding: 1rem 1.25rem; background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius); max-width: 52rem; }
+.venteliste p { margin: 0; }
+.venteliste p + p { margin-top: .35rem; color: var(--muted); font-size: .95rem; }
+.venteliste-h { font-weight: 700; }
+.venteliste a { font-weight: 700; }
+.venteliste-compact { margin-top: 1rem; }
+@media print { .venteliste { border-color: #999; } }

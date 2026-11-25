@@ -30,6 +30,9 @@ Implement AI sætter AI-agenter, automatiseringer og AI-værktøjer som Microsof
 - [Hvor går danske SMV'er i stå med AI?](https://www.implement-ai.dk/viden/hvor-gaar-danske-smv-i-staa-med-ai/): Næsten halvdelen af danske SMV'er har arbejdet med AI, men kun 10 % har implementeret det systematisk. Her er alle barriererne og kilderne bag tallene.
 - [Copilot til virksomheder: licens og pris](https://www.implement-ai.dk/viden/copilot-licens-pris-virksomheder/): Hvad koster Microsoft Copilot til virksomheder i kroner, hvad kan den gratis Copilot Chat, og hvilken grundlicens kræver det? Overblik for danske SMV'er.
 - [Mærkning af AI-indhold fra 2. december 2026](https://www.implement-ai.dk/viden/maerkning-af-ai-indhold-2-december/): Fra 2. december 2026 gælder reglerne om mærkning af AI-genereret indhold fuldt ud. Her er, hvad leverandørerne skal, hvad I selv skal, og hvad almindelig markedsføring betyder.
+- [Copilot Credits: forbrugsbetaling bliver standard i 2027](https://www.implement-ai.dk/viden/copilot-credits-forbrugsbetaling/): Microsoft slår forbrugsbetaling i Copilot Credits til som standard for Copilot Business fra starten af 2027, med et loft på 4.000 credits pr. bruger. Hvad det koster, og hvad en SMV bør beslutte nu.
+- [AI-forordningen udskudt: hvad gælder for en SMV?](https://www.implement-ai.dk/viden/ai-forordningen-udskudt-hvad-gaelder-for-smv/): Højrisiko-kravene i AI-forordningen er udskudt til 2027 og 2028. Forbud, AI-færdigheder og gennemsigtighed gælder stadig. Her er, hvad en SMV skal gøre nu.
+- [AI-agenter for SMV'er: de første 3 opgaver](https://www.implement-ai.dk/viden/ai-agenter-for-smv-de-foerste-3-opgaver/): Hvad er en AI-agent, hvad adskiller den fra en chatbot og et workflow, og hvilke tre opgaver bør en SMV starte med? Med Microsofts egne tal for, hvad det koster at køre.
 
 ## Øvrige sider
 
